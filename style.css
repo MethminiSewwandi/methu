@@ -1,0 +1,116 @@
+ 
+    :root {
+ --primary-colors:lightblue;
+--secondary-color:rgb(255, 30, 0);
+--accent-color:green;
+--light-color:white;
+--dark-color:black;
+--succuess-color:lightgreen;
+--warning-color:red;
+--danger-color:orange;
+--gray-color:gray;
+--light-gray:lightgray;
+
+
+ }
+
+
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: 'poppins,sans-serif';
+    background-color: rgb(217, 217, 230);
+    color: darkblue;
+    line-height: 1.6;
+
+}
+
+.container {
+
+    max-width: 100%;
+    margin: 0;
+    padding: 20px;
+
+
+}
+
+header{
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: linear-gradient, var(--primary-colors),var(--secondary-color);
+    color: rgb(2, 1, 1);
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+header h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+header p{
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+.main-content {
+    display: flex;
+    grid-template-columns: 350px 1fr;
+    gap: 15PX;
+}
+
+.form-container {
+    background-color: blanchedalmond;
+    padding: 25px;
+    border-radius:10px ;
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+    box-shadow: 0 4px 6px royalblue(0,0,0,0.05);
+}
+.form-container h2 {
+    font-size: 1.5rem;
+    color: blue;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label{
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: blueviolet;
+}
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 7px solid var(--light-color);
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: 'poppins', sans-serif;
+    transition: border-color 0.3ms;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select:focus,
+.form-group textarea { focus{
+    outline: none;
+    border-color: var(--gray-color);
+}
+
+}
